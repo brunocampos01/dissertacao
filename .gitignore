@@ -130,3 +130,13 @@ logs/*
 
 # data
 download_data/mini-indice_m5.tar.xz
+
+# ROS2 / colcon workspace output
+install/
+log/
+
+# ROS bags
+rosbag2_*/
+
+# Reference papers live outside git (copyrighted, large)
+*.pdf
