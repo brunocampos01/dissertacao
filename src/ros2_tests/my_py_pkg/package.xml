@@ -3,9 +3,9 @@
 <package format="3">
   <name>my_py_pkg</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>Hello-world ROS2 Python node used to learn rclpy basics.</description>
   <maintainer email="brunocampos01@gmail.com">campos</maintainer>
-  <license>TODO: License declaration</license>
+  <license>MIT</license>
 
   <depend>rclpy</depend>
 
