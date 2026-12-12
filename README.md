@@ -154,6 +154,6 @@ Licensed under the [MIT License](LICENSE).
 <a href="https://github.com/brunocampos01" target="_blank"><img src="https://github.com/brunocampos01/devops/blob/master/images/github.png" alt="GitHub" width="30"></a>
 <a href="https://brunocampos01.netlify.app/" target="_blank"><img src="https://github.com/brunocampos01/devops/blob/master/images/blog.png" alt="Website" width="30">
 </a>
-<a href="https://medium.com/@brunocampos01" target="_blank"><img src="https://github.com/brunocampos01/devops/blob/master/images/medium.png" alt="GitHub" width="30">
+<a href="https://medium.com/@brunocampos01" target="_blank"><img src="https://raw.githubusercontent.com/brunocampos01/brunocampos01/main/images/medium.png" alt="Medium" width="30">
 </a>
 </p>
